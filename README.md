@@ -1,4 +1,4 @@
-﻿# 🗂️ FileSwiper
+﻿# 🗂️ FileSwiper - Frozen
 
 **A Tinder-style file cleaner for Android.** Swipe right to keep, left to delete, up to postpone - and free up gigabytes of storage in minutes, not hours.
 
